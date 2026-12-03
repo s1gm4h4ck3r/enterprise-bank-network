@@ -80,13 +80,13 @@ The infrastructure implements a rigorous **Defense-in-Depth** strategy across th
 
 ## 📖 Primary Technical Documentation (Architecture & LLD)
 
-The authoritative technical specifications and architectural decision rationales are maintained in the **[/docs](https://www.google.com/search?q=./docs/)** directory:
+The authoritative technical specifications and architectural decision rationales are maintained in the **[/docs](./docs/)** directory:
 
-1. 📄 **[01-Topology-and-Zones.md](https://www.google.com/search?q=./docs/01-Topology-and-Zones.md)** — Physical/logical topologies, security zones (Outside, DMZ, Trusted, OOB), and core hardware inventory.
-2. 📄 **[02-IPAM-and-VLANs.md](https://www.google.com/search?q=./docs/02-IPAM-and-VLANs.md)** — IP Address Management (IPAM), RFC 1918 allocations, 802.1Q VLAN matrix, and access switchport hardening.
-3. 📄 **[03-Routing-QoS-and-Switching.md](https://www.google.com/search?q=./docs/03-Routing-QoS-and-Switching.md)** — Dynamic routing (OSPF Area 0, eBGP AS 64500), SD-WAN overlays, Spanning Tree tuning, strict QoS DSCP queues, and routing design rationale.
-4. 📄 **[04-Security-and-Perimeter.md](https://www.google.com/search?q=./docs/04-Security-and-Perimeter.md)** — Threat modeling (Flat vs. DMZ), edge firewall placement, Static PAT vs 1:1 NAT trade-offs, L7 Reverse Proxy isolation, and Data Center microsegmentation.
-5. 📄 **[05-Management-and-Observability.md](https://www.google.com/search?q=./docs/05-Management-and-Observability.md)** — Out-of-band console access (OOB), NTP Stratum design, monitoring telemetry, and configuration management automation.
+1. 📄 **[01-Topology-and-Zones.md](./docs/01-Topology-and-Zones.md)** — Physical/logical topologies, security zones (Outside, DMZ, Trusted, OOB), and core hardware inventory.
+2. 📄 **[02-IPAM-and-VLANs.md](./docs/02-IPAM-and-VLANs.md)** — IP Address Management (IPAM), RFC 1918 allocations, 802.1Q VLAN matrix, and access switchport hardening.
+3. 📄 **[03-Routing-QoS-and-Switching.md](./docs/03-Routing-QoS-and-Switching.md)** — Dynamic routing (OSPF Area 0, eBGP AS 64500), SD-WAN overlays, Spanning Tree tuning, strict QoS DSCP queues, and routing design rationale.
+4. 📄 **[04-Security-and-Perimeter.md](./docs/04-Security-and-Perimeter.md)** — Threat modeling (Flat vs. DMZ), edge firewall placement, Static PAT vs 1:1 NAT trade-offs, L7 Reverse Proxy isolation, and Data Center microsegmentation.
+5. 📄 **[05-Management-and-Observability.md](./docs/05-Management-and-Observability.md)** — Out-of-band console access (OOB), NTP Stratum design, monitoring telemetry, and configuration management automation.
 
 ---
 
